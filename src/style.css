@@ -7,7 +7,7 @@ body {
 .up {
   margin-top: -100vh;
 }
-insert {
+.insert {
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -17,4 +17,7 @@ insert {
   position: absolute;
   transform: translate(-50%, -50%) scale(1);
   transition: transform 0.3s ease-in-out;
+}
+.caught{
+  transform: translate(-50%, -50%) scale(0);
 }
